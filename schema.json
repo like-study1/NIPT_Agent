@@ -1,0 +1,459 @@
+{
+  "file": "f:\\python_train\\math\\附件.xlsx",
+  "sheets": [
+    {
+      "name": "男胎检测数据",
+      "dimensions": {
+        "max_row": 1083,
+        "max_column": 31
+      },
+      "header_row": 1,
+      "columns": [
+        {
+          "index": 1,
+          "letter": "A",
+          "name": "序号",
+          "inferred_type": "int",
+          "non_null_samples": 200
+        },
+        {
+          "index": 2,
+          "letter": "B",
+          "name": "孕妇代码",
+          "inferred_type": "string/mixed",
+          "non_null_samples": 200
+        },
+        {
+          "index": 3,
+          "letter": "C",
+          "name": "年龄",
+          "inferred_type": "int",
+          "non_null_samples": 200
+        },
+        {
+          "index": 4,
+          "letter": "D",
+          "name": "身高",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 5,
+          "letter": "E",
+          "name": "体重",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 6,
+          "letter": "F",
+          "name": "末次月经",
+          "inferred_type": "date/datetime",
+          "non_null_samples": 200
+        },
+        {
+          "index": 7,
+          "letter": "G",
+          "name": "IVF妊娠",
+          "inferred_type": "string/mixed",
+          "non_null_samples": 200
+        },
+        {
+          "index": 8,
+          "letter": "H",
+          "name": "检测日期",
+          "inferred_type": "int",
+          "non_null_samples": 200
+        },
+        {
+          "index": 9,
+          "letter": "I",
+          "name": "检测抽血次数",
+          "inferred_type": "int",
+          "non_null_samples": 200
+        },
+        {
+          "index": 10,
+          "letter": "J",
+          "name": "检测孕周",
+          "inferred_type": "string/mixed",
+          "non_null_samples": 200
+        },
+        {
+          "index": 11,
+          "letter": "K",
+          "name": "孕妇BMI",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 12,
+          "letter": "L",
+          "name": "原始读段数",
+          "inferred_type": "int",
+          "non_null_samples": 200
+        },
+        {
+          "index": 13,
+          "letter": "M",
+          "name": "在参考基因组上比对的比例",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 14,
+          "letter": "N",
+          "name": "重复读段的比例",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 15,
+          "letter": "O",
+          "name": "唯一比对的读段数",
+          "inferred_type": "int",
+          "non_null_samples": 200
+        },
+        {
+          "index": 16,
+          "letter": "P",
+          "name": "GC含量",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 17,
+          "letter": "Q",
+          "name": "13号染色体的Z值",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 18,
+          "letter": "R",
+          "name": "18号染色体的Z值",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 19,
+          "letter": "S",
+          "name": "21号染色体的Z值",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 20,
+          "letter": "T",
+          "name": "X染色体的Z值",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 21,
+          "letter": "U",
+          "name": "Y染色体的Z值",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 22,
+          "letter": "V",
+          "name": "Y染色体浓度",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 23,
+          "letter": "W",
+          "name": "X染色体浓度",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 24,
+          "letter": "X",
+          "name": "13号染色体的GC含量",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 25,
+          "letter": "Y",
+          "name": "18号染色体的GC含量",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 26,
+          "letter": "Z",
+          "name": "21号染色体的GC含量",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 27,
+          "letter": "AA",
+          "name": "被过滤掉读段数的比例",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 28,
+          "letter": "AB",
+          "name": "染色体的非整倍体",
+          "inferred_type": "string/mixed",
+          "non_null_samples": 30
+        },
+        {
+          "index": 29,
+          "letter": "AC",
+          "name": "怀孕次数",
+          "inferred_type": "string/mixed",
+          "non_null_samples": 200
+        },
+        {
+          "index": 30,
+          "letter": "AD",
+          "name": "生产次数",
+          "inferred_type": "int",
+          "non_null_samples": 200
+        },
+        {
+          "index": 31,
+          "letter": "AE",
+          "name": "胎儿是否健康",
+          "inferred_type": "string/mixed",
+          "non_null_samples": 200
+        }
+      ]
+    },
+    {
+      "name": "女胎检测数据",
+      "dimensions": {
+        "max_row": 606,
+        "max_column": 31
+      },
+      "header_row": 1,
+      "columns": [
+        {
+          "index": 1,
+          "letter": "A",
+          "name": "序号",
+          "inferred_type": "int",
+          "non_null_samples": 200
+        },
+        {
+          "index": 2,
+          "letter": "B",
+          "name": "孕妇代码",
+          "inferred_type": "string/mixed",
+          "non_null_samples": 200
+        },
+        {
+          "index": 3,
+          "letter": "C",
+          "name": "年龄",
+          "inferred_type": "int",
+          "non_null_samples": 200
+        },
+        {
+          "index": 4,
+          "letter": "D",
+          "name": "身高",
+          "inferred_type": "int",
+          "non_null_samples": 200
+        },
+        {
+          "index": 5,
+          "letter": "E",
+          "name": "体重",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 6,
+          "letter": "F",
+          "name": "末次月经",
+          "inferred_type": "date/datetime",
+          "non_null_samples": 196
+        },
+        {
+          "index": 7,
+          "letter": "G",
+          "name": "IVF妊娠",
+          "inferred_type": "string/mixed",
+          "non_null_samples": 200
+        },
+        {
+          "index": 8,
+          "letter": "H",
+          "name": "检测日期",
+          "inferred_type": "int",
+          "non_null_samples": 200
+        },
+        {
+          "index": 9,
+          "letter": "I",
+          "name": "检测抽血次数",
+          "inferred_type": "int",
+          "non_null_samples": 200
+        },
+        {
+          "index": 10,
+          "letter": "J",
+          "name": "检测孕周",
+          "inferred_type": "string/mixed",
+          "non_null_samples": 200
+        },
+        {
+          "index": 11,
+          "letter": "K",
+          "name": "孕妇BMI",
+          "inferred_type": "float",
+          "non_null_samples": 199
+        },
+        {
+          "index": 12,
+          "letter": "L",
+          "name": "原始读段数",
+          "inferred_type": "int",
+          "non_null_samples": 200
+        },
+        {
+          "index": 13,
+          "letter": "M",
+          "name": "在参考基因组上比对的比例",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 14,
+          "letter": "N",
+          "name": "重复读段的比例",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 15,
+          "letter": "O",
+          "name": "唯一比对的读段数",
+          "inferred_type": "int",
+          "non_null_samples": 200
+        },
+        {
+          "index": 16,
+          "letter": "P",
+          "name": "GC含量",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 17,
+          "letter": "Q",
+          "name": "13号染色体的Z值",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 18,
+          "letter": "R",
+          "name": "18号染色体的Z值",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 19,
+          "letter": "S",
+          "name": "21号染色体的Z值",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 20,
+          "letter": "T",
+          "name": "X染色体的Z值",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 21,
+          "letter": "U",
+          "name": "Column21",
+          "inferred_type": "empty",
+          "non_null_samples": 0
+        },
+        {
+          "index": 22,
+          "letter": "V",
+          "name": "Column22",
+          "inferred_type": "empty",
+          "non_null_samples": 0
+        },
+        {
+          "index": 23,
+          "letter": "W",
+          "name": "X染色体浓度",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 24,
+          "letter": "X",
+          "name": "13号染色体的GC含量",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 25,
+          "letter": "Y",
+          "name": "18号染色体的GC含量",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 26,
+          "letter": "Z",
+          "name": "21号染色体的GC含量",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 27,
+          "letter": "AA",
+          "name": "被过滤掉读段数的比例",
+          "inferred_type": "float",
+          "non_null_samples": 200
+        },
+        {
+          "index": 28,
+          "letter": "AB",
+          "name": "染色体的非整倍体",
+          "inferred_type": "string/mixed",
+          "non_null_samples": 29
+        },
+        {
+          "index": 29,
+          "letter": "AC",
+          "name": "怀孕次数",
+          "inferred_type": "int",
+          "non_null_samples": 200
+        },
+        {
+          "index": 30,
+          "letter": "AD",
+          "name": "生产次数",
+          "inferred_type": "int",
+          "non_null_samples": 200
+        },
+        {
+          "index": 31,
+          "letter": "AE",
+          "name": "胎儿是否健康",
+          "inferred_type": "string/mixed",
+          "non_null_samples": 200
+        }
+      ]
+    }
+  ]
+}
